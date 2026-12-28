@@ -1,0 +1,15 @@
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\bin\Debug\net10.0\SmartWarehouse.exe
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\bin\Debug\net10.0\SmartWarehouse.deps.json
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\bin\Debug\net10.0\SmartWarehouse.runtimeconfig.json
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\bin\Debug\net10.0\SmartWarehouse.dll
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\bin\Debug\net10.0\SmartWarehouse.pdb
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.AssemblyInfoInputs.cache
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.AssemblyInfo.cs
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.csproj.CoreCompileInputs.cache
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.sourcelink.json
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.dll
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\refint\SmartWarehouse.dll
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.pdb
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\SmartWarehouse.genruntimeconfig.cache
+C:\Users\Franci\Desktop\Smart-Warehouse\src\SmartWarehouse\obj\Debug\net10.0\ref\SmartWarehouse.dll
