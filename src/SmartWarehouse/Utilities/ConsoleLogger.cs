@@ -37,42 +37,41 @@ public sealed class ConsoleLogger
             return;
         }
 
-        WriteLine("EVNT", message);
+        WriteLine("EVNT", message, ConsoleColor.Gray);
     }
 
     public void LogWarning(string message) => WriteLine("WARN", message, ConsoleColor.Yellow);
 
     public void LogError(string message) => WriteLine("ERR ", message, ConsoleColor.Red);
 
-    private void WriteLine(string level, string message, ConsoleColor? color = null)
+    private void WriteLine(string level, string message, ConsoleColor levelColor)
     {
         long start = Interlocked.Read(ref _startTimestamp);
         TimeSpan elapsed = Stopwatch.GetElapsedTime(start);
-        string prefix = $"[{(int)elapsed.TotalMinutes:00}:{elapsed.Seconds:00}.{elapsed.Milliseconds:000}] [{level}] ";
+        string timestamp = $"  [{(int)elapsed.TotalMinutes:00}:{elapsed.Seconds:00}.{elapsed.Milliseconds:000}]";
 
         // Sezione critica breve e sincrona (nessun await, nessun lock annidato):
         // impedisce race condition sull'output e sui colori della console.
         lock (_consoleLock)
         {
-            if (color.HasValue)
+            ConsoleColor previousColor = Console.ForegroundColor;
+            try
             {
-                ConsoleColor previousColor = Console.ForegroundColor;
-                try
-                {
-                    Console.ForegroundColor = color.Value;
-                    Console.Write(prefix);
-                }
-                finally
-                {
-                    Console.ForegroundColor = previousColor;
-                }
+                Console.ForegroundColor = ConsoleColor.DarkGray;
+                Console.Write($"{timestamp} │ ");
 
-                Console.WriteLine(message);
+                Console.ForegroundColor = levelColor;
+                Console.Write(level);
+
+                Console.ForegroundColor = ConsoleColor.DarkGray;
+                Console.Write(" │ ");
             }
-            else
+            finally
             {
-                Console.WriteLine(prefix + message);
+                Console.ForegroundColor = previousColor;
             }
+
+            Console.WriteLine(message);
         }
     }
 }

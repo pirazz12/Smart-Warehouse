@@ -1,3 +1,4 @@
+using System.Text;
 using SmartWarehouse.Models;
 using SmartWarehouse.Services;
 using SmartWarehouse.Utilities;
@@ -11,6 +12,9 @@ public static class Program
 {
     public static async Task Main()
     {
+        // Abilita UTF-8 per visualizzare correttamente bordi e caratteri accentati su Windows.
+        Console.OutputEncoding = Encoding.UTF8;
+
         SimulationConfig config = ConsoleMenu.PromptForConfig();
         ConsoleLogger logger = new(config.EnableVerboseLogs);
 

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartWarehouse")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a0484f743ee27e36ed718adfeb366ab612c251c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d03ac6be12c141ee23f1ecbd4b230791afa5caa")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartWarehouse")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartWarehouse")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
